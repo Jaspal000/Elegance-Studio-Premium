@@ -1,0 +1,174 @@
+{
+  "meta": {
+    "title": "Project Elegance | Studio de Design d'Intérieur",
+    "description": "Intérieurs intemporels conçus avec précision, retenue et chaleur. Studio de design d'intérieur haut de gamme créant des espaces qui respirent l'élégance.",
+    "keywords": "design d'intérieur, intérieurs de luxe, décoration d'intérieur, aménagement intérieur, studio de design, Paris, New York, Los Angeles"
+  },
+  "nav": {
+    "logo": "Elegance",
+    "menu": "Menu",
+    "studio": "Le Studio",
+    "services": "Services",
+    "work": "Réalisations",
+    "contact": "Contact",
+    "close": "Fermer"
+  },
+  "language": {
+    "fr": "FR",
+    "en": "EN",
+    "select": "Choisir la langue"
+  },
+  "hero": {
+    "headline": "ELEGANCE",
+    "subtitle": "Studio de design d'intérieur",
+    "description": "Des intérieurs intemporels conçus avec précision, retenue et chaleur.",
+    "cta": "Réserver une consultation",
+    "scroll": "Découvrir"
+  },
+  "philosophy": {
+    "label": "PHILOSOPHIE",
+    "headline": "Élégance",
+    "description": "Nous concevons des espaces qui semblent effortless—où la proportion, le matériau et la lumière se rencontrent pour créer une confiance tranquille.",
+    "cta": "Découvrir le studio"
+  },
+  "statements": {
+    "refinement": {
+      "label": "ARTISANAT",
+      "headline": "Raffinement",
+      "description": "Chaque joint, chaque finition et chaque texture sont considérés—pour que la pièce soit complète sans jamais paraître surchargée.",
+      "cta": "Voir notre processus"
+    },
+    "design": {
+      "label": "INTENTION",
+      "headline": "Design",
+      "description": "Nous éditons avant d'ajouter. Le résultat est une clarté : des espaces qui respirent et fonctionnent magnifiquement.",
+      "cta": "Voir nos réalisations"
+    },
+    "beauty": {
+      "label": "ATMOSPHÈRE",
+      "headline": "Beauté",
+      "description": "La beauté n'est pas de la décoration—c'est la sensation d'être chez soi dans un espace qui vous comprend.",
+      "cta": "Explorer nos intérieurs"
+    },
+    "style": {
+      "label": "SIGNATURE",
+      "headline": "Style",
+      "description": "Notre travail équilibre la proportion classique avec la retenue moderne—adapté à votre façon de vivre.",
+      "cta": "Voir le portfolio"
+    },
+    "grace": {
+      "label": "FLUIDITÉ",
+      "headline": "Grâce",
+      "description": "De pièce en pièce, nous créons un rythme—pour que la maison raconte une histoire cohérente.",
+      "cta": "Planifier votre projet"
+    },
+    "charm": {
+      "label": "PERSONNALITÉ",
+      "headline": "Charme",
+      "description": "Nous superposons les détails qui donnent l'impression d'un espace vécu : texture, patine et objets chargés de sens.",
+      "cta": "Commencer votre histoire"
+    },
+    "innovation": {
+      "label": "MÉTHODE",
+      "headline": "Innovation",
+      "description": "Nous utilisons des outils modernes—visualisation 3D, documentation précise et sourcing curated—pour que la construction soit calme et le résultat certain.",
+      "cta": "Demander une proposition"
+    }
+  },
+  "services": {
+    "label": "Ce Que Nous Faisons",
+    "headline": "Services",
+    "description": "Du concept à l'installation, nous gérons les détails—pour que vous puissiez vous concentrer sur votre emménagement.",
+    "download": "Télécharger nos services",
+    "items": {
+      "interior": {
+        "title": "Design d'Intérieur",
+        "description": "Design complet, documentation et coordination de projet."
+      },
+      "styling": {
+        "title": "Styling & Curation",
+        "description": "Art, objets et finitions qui personnalisent l'espace."
+      },
+      "renovation": {
+        "title": "Planification de Rénovation",
+        "description": "Modification de plans, matériaux et coordination avec les artisans."
+      }
+    },
+    "work": {
+      "label": "Réalisations Sélectionnées",
+      "headline": "Études de Cas",
+      "cases": {
+        "park": {
+          "title": "Résidence Park Avenue",
+          "category": "Salon"
+        },
+        "hudson": {
+          "title": "Loft Hudson",
+          "category": "Cuisine"
+        },
+        "westside": {
+          "title": "Maison de Ville Westside",
+          "category": "Chambre"
+        },
+        "lakeside": {
+          "title": "Retraite au Bord du Lac",
+          "category": "Salle de bain"
+        }
+      }
+    }
+  },
+  "testimonial": {
+    "quote": "Ils ont compris l'objectif—élégant, calme et complètement habitable.",
+    "attribution": "— Client, Résidence Park Avenue",
+    "ctaPrimary": "Démarrer votre projet",
+    "ctaSecondary": "Voir les tarifs"
+  },
+  "contact": {
+    "label": "Contactez-Nous",
+    "headline": "Concevons quelque chose d'extraordinaire.",
+    "description": "Parlez-nous de votre projet. Nous répondrons sous deux jours ouvrables.",
+    "details": {
+      "email": "hello@projectelegance.studio",
+      "locations": "New York • Los Angeles • À distance",
+      "instagram": "@projectelegance"
+    },
+    "form": {
+      "name": {
+        "label": "Nom",
+        "placeholder": "Votre nom"
+      },
+      "email": {
+        "label": "E-mail",
+        "placeholder": "votre@email.com"
+      },
+      "location": {
+        "label": "Lieu du projet",
+        "placeholder": "Ville, Pays"
+      },
+      "budget": {
+        "label": "Budget approximatif",
+        "placeholder": "Sélectionner un budget",
+        "options": {
+          "50k-100k": "50 000 € - 100 000 €",
+          "100k-250k": "100 000 € - 250 000 €",
+          "250k-500k": "250 000 € - 500 000 €",
+          "500k+": "500 000 €+"
+        }
+      },
+      "message": {
+        "label": "Message",
+        "placeholder": "Parlez-nous de votre projet..."
+      },
+      "submit": "Envoyer la demande",
+      "success": {
+        "title": "Merci !",
+        "message": "Nous vous contacterons sous deux jours ouvrables."
+      }
+    }
+  },
+  "footer": {
+    "copyright": "© Project Elegance Studio. Tous droits réservés.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions"
+  }
+}

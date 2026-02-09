@@ -1,0 +1,245 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Project Elegance Dark Theme */
+    --background: 0 0% 4.7%;
+    --foreground: 40 23% 94%;
+    --card: 0 0% 6%;
+    --card-foreground: 40 23% 94%;
+    --popover: 0 0% 6%;
+    --popover-foreground: 40 23% 94%;
+    --primary: 42 45% 57%;
+    --primary-foreground: 0 0% 4.7%;
+    --secondary: 36 38% 29%;
+    --secondary-foreground: 40 23% 94%;
+    --muted: 0 0% 12%;
+    --muted-foreground: 40 10% 60%;
+    --accent: 42 45% 57%;
+    --accent-foreground: 0 0% 4.7%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 18%;
+    --input: 0 0% 18%;
+    --ring: 42 45% 57%;
+    --radius: 0.25rem;
+    --sidebar-background: 0 0% 6%;
+    --sidebar-foreground: 40 23% 94%;
+    --sidebar-primary: 42 45% 57%;
+    --sidebar-primary-foreground: 0 0% 4.7%;
+    --sidebar-accent: 0 0% 12%;
+    --sidebar-accent-foreground: 40 23% 94%;
+    --sidebar-border: 0 0% 18%;
+    --sidebar-ring: 42 45% 57%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  html {
+    scroll-behavior: auto;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  
+  body {
+    @apply bg-elegance-dark text-elegance-cream font-body;
+    overflow-x: hidden;
+  }
+  
+  ::selection {
+    background: rgba(200, 164, 92, 0.3);
+    color: #F4F1EA;
+  }
+}
+
+@layer components {
+  /* Typography */
+  .heading-hero {
+    @apply font-display font-semibold uppercase text-hero text-elegance-cream;
+  }
+  
+  .heading-section {
+    @apply font-display font-semibold uppercase text-section text-elegance-cream;
+  }
+  
+  .text-body {
+    @apply font-body text-base leading-relaxed text-elegance-cream;
+  }
+  
+  .text-caption {
+    @apply font-body text-micro uppercase text-elegance-cream-muted;
+  }
+  
+  /* Premium Button */
+  .btn-premium {
+    @apply relative inline-flex items-center justify-center px-8 py-4 font-body text-sm font-semibold uppercase tracking-widest text-elegance-dark bg-elegance-gold overflow-hidden transition-all duration-300;
+  }
+  
+  .btn-premium::before {
+    content: '';
+    @apply absolute inset-0 bg-elegance-cream transform -translate-x-full transition-transform duration-300;
+  }
+  
+  .btn-premium:hover::before {
+    @apply translate-x-0;
+  }
+  
+  .btn-premium span {
+    @apply relative z-10;
+  }
+  
+  .btn-premium:hover {
+    @apply shadow-glow;
+  }
+  
+  /* Secondary Button */
+  .btn-secondary {
+    @apply relative inline-flex items-center justify-center px-8 py-4 font-body text-sm font-semibold uppercase tracking-widest text-elegance-cream border border-elegance-cream/35 overflow-hidden transition-all duration-300;
+  }
+  
+  .btn-secondary::before {
+    content: '';
+    @apply absolute inset-0 bg-elegance-cream transform -translate-x-full transition-transform duration-300;
+  }
+  
+  .btn-secondary:hover::before {
+    @apply translate-x-0;
+  }
+  
+  .btn-secondary span {
+    @apply relative z-10 transition-colors duration-300;
+  }
+  
+  .btn-secondary:hover span {
+    @apply text-elegance-dark;
+  }
+  
+  /* Glassmorphism */
+  .glass {
+    @apply backdrop-blur-xl bg-elegance-dark/70 border-b border-elegance-cream/10;
+  }
+  
+  /* Section Base */
+  .section-pinned {
+    @apply relative w-screen h-screen overflow-hidden;
+  }
+  
+  /* Hairline */
+  .hairline {
+    @apply w-full h-px bg-elegance-cream/20;
+  }
+  
+  /* Grain Overlay */
+  .grain-overlay {
+    @apply fixed inset-0 pointer-events-none z-50;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+    opacity: 0.04;
+    mix-blend-mode: overlay;
+  }
+  
+  /* Scroll Progress Bar */
+  .scroll-progress {
+    @apply fixed top-0 left-0 h-0.5 bg-elegance-gold z-[100] origin-left;
+  }
+  
+  /* Image Treatment */
+  .img-cinematic {
+    @apply w-full h-full object-cover;
+    filter: saturate(0.7) contrast(1.05);
+  }
+  
+  /* Text Reveal Animation */
+  .text-reveal {
+    @apply overflow-hidden;
+  }
+  
+  .text-reveal-inner {
+    @apply transform translate-y-full;
+  }
+  
+  .text-reveal.active .text-reveal-inner {
+    @apply translate-y-0 transition-transform duration-700 ease-premium;
+  }
+  
+  /* Card Hover Effect */
+  .card-hover {
+    @apply transition-all duration-500 ease-premium;
+  }
+  
+  .card-hover:hover {
+    @apply transform -translate-y-2;
+  }
+  
+  /* Link Underline Animation */
+  .link-underline {
+    @apply relative;
+  }
+  
+  .link-underline::after {
+    content: '';
+    @apply absolute bottom-0 left-0 w-0 h-px bg-elegance-gold transition-all duration-300;
+  }
+  
+  .link-underline:hover::after {
+    @apply w-full;
+  }
+  
+  /* Form Input */
+  .input-elegance {
+    @apply w-full px-4 py-3 bg-transparent border border-elegance-cream/20 text-elegance-cream placeholder:text-elegance-cream/40 focus:outline-none focus:border-elegance-gold transition-colors duration-300;
+  }
+  
+  /* Focus Ring */
+  .focus-ring:focus {
+    @apply outline-none ring-2 ring-elegance-gold ring-offset-2 ring-offset-elegance-dark;
+  }
+}
+
+@layer utilities {
+  /* Hide scrollbar */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  
+  /* Text balance */
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  /* GPU acceleration */
+  .gpu {
+    transform: translateZ(0);
+    will-change: transform;
+  }
+  
+  /* Safe area padding */
+  .safe-area {
+    padding-left: max(1.5rem, env(safe-area-inset-left));
+    padding-right: max(1.5rem, env(safe-area-inset-right));
+  }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

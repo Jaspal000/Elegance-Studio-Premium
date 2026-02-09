@@ -1,0 +1,174 @@
+{
+  "meta": {
+    "title": "Project Elegance | Interior Design Studio",
+    "description": "Timeless interiors crafted with precision, restraint, and warmth. A high-end interior design studio creating spaces that breathe elegance.",
+    "keywords": "interior design, luxury interiors, home design, elegant spaces, design studio, New York, Los Angeles"
+  },
+  "nav": {
+    "logo": "Elegance",
+    "menu": "Menu",
+    "studio": "Studio",
+    "services": "Services",
+    "work": "Work",
+    "contact": "Contact",
+    "close": "Close"
+  },
+  "language": {
+    "fr": "FR",
+    "en": "EN",
+    "select": "Select language"
+  },
+  "hero": {
+    "headline": "ELEGANCE",
+    "subtitle": "Interior design studio",
+    "description": "Timeless interiors crafted with precision, restraint, and warmth.",
+    "cta": "Book a consultation",
+    "scroll": "Scroll to explore"
+  },
+  "philosophy": {
+    "label": "PHILOSOPHY",
+    "headline": "Elegance",
+    "description": "We design spaces that feel effortless—where proportion, material, and light meet to create quiet confidence.",
+    "cta": "Meet the studio"
+  },
+  "statements": {
+    "refinement": {
+      "label": "CRAFT",
+      "headline": "Refinement",
+      "description": "Every joint, finish, and texture is considered—so the room feels complete without ever feeling busy.",
+      "cta": "See our process"
+    },
+    "design": {
+      "label": "INTENTION",
+      "headline": "Design",
+      "description": "We edit before we add. The result is clarity: spaces that breathe and function beautifully.",
+      "cta": "View selected work"
+    },
+    "beauty": {
+      "label": "ATMOSPHERE",
+      "headline": "Beauty",
+      "description": "Beauty isn't decoration—it's the feeling of being at home in a space that understands you.",
+      "cta": "Explore interiors"
+    },
+    "style": {
+      "label": "SIGNATURE",
+      "headline": "Style",
+      "description": "Our work balances classic proportion with modern restraint—tailored to how you actually live.",
+      "cta": "See the portfolio"
+    },
+    "grace": {
+      "label": "FLOW",
+      "headline": "Grace",
+      "description": "From room to room, we create rhythm—so the home feels like one coherent story.",
+      "cta": "Plan your project"
+    },
+    "charm": {
+      "label": "PERSONALITY",
+      "headline": "Charm",
+      "description": "We layer in the details that make a space feel lived-in: texture, patina, and objects with meaning.",
+      "cta": "Start your story"
+    },
+    "innovation": {
+      "label": "METHOD",
+      "headline": "Innovation",
+      "description": "We use modern tools—3D visualization, precise documentation, and curated sourcing—so the build is calm and the outcome is certain.",
+      "cta": "Request a proposal"
+    }
+  },
+  "services": {
+    "label": "What We Do",
+    "headline": "Services",
+    "description": "From concept to install, we manage the details—so you can focus on moving in.",
+    "download": "Download capabilities",
+    "items": {
+      "interior": {
+        "title": "Interior Design",
+        "description": "Full-service design, documentation, and coordination."
+      },
+      "styling": {
+        "title": "Styling & Curation",
+        "description": "Art, objects, and finishing layers that personalize the space."
+      },
+      "renovation": {
+        "title": "Renovation Planning",
+        "description": "Layout changes, materials, and builder alignment."
+      }
+    },
+    "work": {
+      "label": "Selected Work",
+      "headline": "Case Studies",
+      "cases": {
+        "park": {
+          "title": "Park Avenue Residence",
+          "category": "Living room"
+        },
+        "hudson": {
+          "title": "Hudson Loft",
+          "category": "Kitchen"
+        },
+        "westside": {
+          "title": "Westside Townhouse",
+          "category": "Bedroom"
+        },
+        "lakeside": {
+          "title": "Lakeside Retreat",
+          "category": "Bathroom"
+        }
+      }
+    }
+  },
+  "testimonial": {
+    "quote": "They understood the assignment—elegant, calm, and completely livable.",
+    "attribution": "— Client, Park Avenue Residence",
+    "ctaPrimary": "Start your project",
+    "ctaSecondary": "View pricing"
+  },
+  "contact": {
+    "label": "Get in Touch",
+    "headline": "Let's design something extraordinary.",
+    "description": "Tell us what you're building. We'll respond within two business days.",
+    "details": {
+      "email": "hello@projectelegance.studio",
+      "locations": "New York • Los Angeles • Remote",
+      "instagram": "@projectelegance"
+    },
+    "form": {
+      "name": {
+        "label": "Name",
+        "placeholder": "Your name"
+      },
+      "email": {
+        "label": "Email",
+        "placeholder": "your@email.com"
+      },
+      "location": {
+        "label": "Project Location",
+        "placeholder": "City, Country"
+      },
+      "budget": {
+        "label": "Budget Range",
+        "placeholder": "Select budget",
+        "options": {
+          "50k-100k": "$50k - $100k",
+          "100k-250k": "$100k - $250k",
+          "250k-500k": "$250k - $500k",
+          "500k+": "$500k+"
+        }
+      },
+      "message": {
+        "label": "Message",
+        "placeholder": "Tell us about your project..."
+      },
+      "submit": "Send inquiry",
+      "success": {
+        "title": "Thank you!",
+        "message": "We'll be in touch within two business days."
+      }
+    }
+  },
+  "footer": {
+    "copyright": "© Project Elegance Studio. All rights reserved.",
+    "privacy": "Privacy",
+    "terms": "Terms"
+  }
+}
